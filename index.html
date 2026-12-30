@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BayOSS 湾区开源驿站 · 在开源世界为来来往往的开源人提供一个小小驿站</title>
+  <meta name="description" content="BayOSS 湾区开源驿站：连接开源人、开源项目、开源活动与开放知识。在开源世界为来来往往的开源人提供一个小小驿站。" />
+  <meta name="theme-color" content="#F6F4ED" />
+  <meta property="og:title" content="BayOSS 湾区开源驿站" />
+  <meta property="og:description" content="在开源世界为来来往往的开源人提供一个小小驿站！" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bayoss.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('bayoss-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="BayOSS 湾区开源驿站首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 2.8 34.9 11.4v17.2L20 37.2 5.1 28.6V11.4L20 2.8Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M20 8.5 29.8 14.2v11.6L20 31.5l-9.8-5.7V14.2L20 8.5Z" stroke="currentColor" stroke-width="1" opacity=".45" />
+            <circle cx="20" cy="20" r="4.2" fill="var(--accent)" />
+            <path d="M20 2.8v5.7M34.9 11.4l-5.1 2.8M34.9 28.6l-5.1-2.8M20 37.2v-5.7M5.1 28.6l5.1-2.8M5.1 11.4l5.1 2.8" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>BayOSS</strong>
+          <small>湾区开源驿站</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="主导航">
+        <a href="#about">关于驿站</a>
+        <a href="#projects">项目地图</a>
+        <a href="#events">活动足迹</a>
+        <a href="#join">加入我们</a>
+        <a href="#resources">开放资源</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换昼夜模式" title="切换昼夜模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.3 15.6A8.6 8.6 0 0 1 8.4 3.7a8.8 8.8 0 1 0 11.9 11.9Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="btn btn-sm btn-dark" href="https://github.com/bayoss" target="_blank" rel="noopener noreferrer">
+          GitHub
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> 22°32′N · 114°03′E &nbsp;/&nbsp; GREATER BAY AREA · EST. 2023</p>
+          <h1 id="hero-title">
+            <span class="hero-latin">BayOSS</span>
+            <span class="hero-cn">湾区开源驿站</span>
+          </h1>
+          <p class="hero-lead">在开源世界，为来来往往的开源人提供一个小小驿站。</p>
+          <p class="hero-en">A mini platform for open source people to come and go in the open source world.</p>
+          <p class="hero-desc">连接人、项目、活动与知识。无论你正在寻找同路人、发起一场沙龙，还是想让一份开放协作的公共产物落地，这里都有一盏灯。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#join">加入社区 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#projects">探索 14 个仓库</a>
+          </div>
+          <p class="hero-note">开放 · 包容 · 非营利 · 欢迎每一个开源人</p>
+        </div>
+
+        <div class="hero-visual" aria-label="BayOSS 开源驿站连接示意图">
+          <div class="station-board">
+            <div class="board-head">
+              <span class="mono">STATION MAP / 驿站坐标</span>
+              <span class="board-badge">OPEN 24/7</span>
+            </div>
+            <svg class="station-svg" viewBox="0 0 460 360" fill="none" role="img" aria-label="开源人、开源项目、开源活动与开放知识四条路径汇聚到 BayOSS 驿站">
+              <defs>
+                <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <circle cx="1" cy="1" r="1" fill="currentColor" opacity=".16" />
+                </pattern>
+                <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity=".26" />
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <rect width="460" height="360" fill="url(#dots)" />
+
+              <!-- routes -->
+              <path class="route" d="M78 76 C 150 76, 160 140, 230 180" />
+              <path class="route route-2" d="M382 76 C 310 76, 300 140, 230 180" />
+              <path class="route route-3" d="M78 286 C 150 286, 160 220, 230 180" />
+              <path class="route route-4" d="M382 286 C 310 286, 300 220, 230 180" />
+
+              <!-- outer nodes -->
+              <g class="node">
+                <circle cx="78" cy="76" r="24" class="node-ring" />
+                <circle cx="78" cy="76" r="5" class="node-dot" />
+                <text x="78" y="122" text-anchor="middle" class="svg-label">开源人</text>
+                <text x="78" y="138" text-anchor="middle" class="svg-sub">PEOPLE</text>
+              </g>
+              <g class="node">
+                <circle cx="382" cy="76" r="24" class="node-ring" />
+                <circle cx="382" cy="76" r="5" class="node-dot" />
+                <text x="382" y="122" text-anchor="middle" class="svg-label">开源项目</text>
+                <text x="382" y="138" text-anchor="middle" class="svg-sub">PROJECTS</text>
+              </g>
+              <g class="node">
+                <circle cx="78" cy="286" r="24" class="node-ring" />
+                <circle cx="78" cy="286" r="5" class="node-dot" />
+                <text x="78" y="332" text-anchor="middle" class="svg-label">开源活动</text>
+                <text x="78" y="348" text-anchor="middle" class="svg-sub">EVENTS</text>
+              </g>
+              <g class="node">
+                <circle cx="382" cy="286" r="24" class="node-ring" />
+                <circle cx="382" cy="286" r="5" class="node-dot" />
+                <text x="382" y="332" text-anchor="middle" class="svg-label">开放知识</text>
+                <text x="382" y="348" text-anchor="middle" class="svg-sub">KNOWLEDGE</text>
+              </g>
+
+              <!-- center station -->
+              <circle cx="230" cy="180" r="86" fill="url(#halo)" />
+              <circle cx="230" cy="180" r="52" class="center-pulse" />
+              <circle cx="230" cy="180" r="42" class="center-ring" />
+              <path d="M230 146 260 163v34l-30 17-30-17v-34l30-17Z" class="center-hex" />
+              <circle cx="230" cy="180" r="9" fill="var(--accent)" />
+              <text x="230" y="252" text-anchor="middle" class="svg-center-label">BAYOSS</text>
+              <text x="230" y="270" text-anchor="middle" class="svg-sub">湾区开源驿站</text>
+
+              <text x="18" y="22" class="svg-coord">N 22°32′</text>
+              <text x="442" y="22" text-anchor="end" class="svg-coord">E 114°03′</text>
+            </svg>
+            <div class="board-foot">
+              <span class="mono">NEXT STOP · 开放协作</span>
+              <span class="stamp" aria-hidden="true">驿站 · 01</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stat-strip reveal">
+          <div class="stat"><strong>14</strong><span>公开仓库 / REPOS</span></div>
+          <div class="stat"><strong>10</strong><span>原创项目 / ORIGINAL</span></div>
+          <div class="stat"><strong>4</strong><span>开放镜像 / MIRRORS</span></div>
+          <div class="stat"><strong>2023</strong><span>驿站启程 / SINCE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">01 / ABOUT THE STATION</p>
+          <h2 id="about-title">来来往往，总有一盏灯</h2>
+          <p class="section-sub">BayOSS 不是一座封闭的俱乐部，而是一处面向所有开源人的中转站：在这里相遇、共建、出发，再把开放的价值带向更远的地方。</p>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><circle cx="12" cy="11" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="23" cy="13" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 25c0-4.2 3.4-7 7.5-7s7.5 2.8 7.5 7M19 25c.3-3 2-5.2 4.6-5.8 2.8-.6 5 1.1 5 4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <span class="pillar-no">01</span>
+            <h3>相遇与连接</h3>
+            <p>探讨分享对开源的理解与实践，交流合作意向与工作机会，结识大湾区乃至更广阔范围内的开源同路人。</p>
+          </article>
+          <article class="pillar reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M5 7.5c4.5-1.4 8 .3 11 2.5 3-2.2 6.5-3.9 11-2.5v16.8c-4.5-1.3-8 .4-11 2.5-3-2.1-6.5-3.8-11-2.5V7.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 10v16.8" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <span class="pillar-no">02</span>
+            <h3>知识与治理</h3>
+            <p>协作维护开源知识地图、GGI 开源治理手册脑图、数字发展原则中译与 OSPO 网站模板，把经验沉淀为公共知识。</p>
+          </article>
+          <article class="pillar reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M6 27V8l6-3 8 3 6-3v19l-6 3-8-3-6 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 5v19M20 8v19" stroke="currentColor" stroke-width="1.6"/><circle cx="25" cy="8" r="2.5" fill="var(--accent)"/></svg>
+            </div>
+            <span class="pillar-no">03</span>
+            <h3>活动与共创</h3>
+            <p>发起开源读书沙龙、Hacktoberfest 大湾区牵手活动，开放收集国内外开源会议与日历，也支持每个人发起新的提案。</p>
+          </article>
+        </div>
+
+        <blockquote class="quote reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>在开源世界为来来往往的开源人提供一个小小驿站！</p>
+          <footer>Provide a mini platform for open source people to come and go in the open source world. <span>— bayoss 组织档案</span></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 / PROJECT ATLAS</p>
+          <h2 id="projects-title">十四座路标</h2>
+          <p class="section-sub">从活动清单、开源治理到公共知识翻译，每一座路标都向所有人开放。按主题筛选，找到你想参与的一站。</p>
+        </div>
+
+        <div class="project-toolbar reveal">
+          <div class="filters" role="group" aria-label="按主题筛选项目">
+            <button class="filter is-active" type="button" data-filter="all">全部 <span>14</span></button>
+            <button class="filter" type="button" data-filter="community">活动与社区 <span>3</span></button>
+            <button class="filter" type="button" data-filter="governance">治理与 OSPO <span>6</span></button>
+            <button class="filter" type="button" data-filter="knowledge">开放知识 <span>2</span></button>
+            <button class="filter" type="button" data-filter="infra">站点与档案 <span>3</span></button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.5" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <input id="project-search" type="search" placeholder="搜索仓库名称或关键词…" aria-label="搜索仓库" />
+          </label>
+        </div>
+
+        <p class="result-count mono" id="result-count" aria-live="polite">显示 14 / 14 个仓库</p>
+
+        <div class="project-grid" id="project-grid">
+          <!-- 1 -->
+          <article class="repo-card reveal" data-category="community" data-search="community 社区 公约 贡献 活动 公约 cc0 bayoss">
+            <div class="repo-top"><span class="chip">活动与社区</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/community" target="_blank" rel="noopener noreferrer">community <span aria-hidden="true">↗</span></a></h3>
+            <p>BayOSS 湾区开源驿站社区公约、贡献指南与线下活动记录，所有共创的起点。</p>
+            <div class="repo-meta"><span>CC0-1.0</span><span>更新 2026-06-30</span></div>
+            <div class="repo-foot"><span>★ 1 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/community" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 2 -->
+          <article class="repo-card reveal" data-category="community" data-search="awesome-opensource-events 活动 会议 日历 大会 kubecon ospo hacktoberfest 分享">
+            <div class="repo-top"><span class="chip">活动与社区</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/awesome-opensource-events" target="_blank" rel="noopener noreferrer">awesome-opensource-events <span aria-hidden="true">↗</span></a></h3>
+            <p>开放收集开源主题的国内外活动与会议，以网站和日历形式公开分享。</p>
+            <div class="repo-meta"><span>活动清单</span><span>更新 2025-11-09</span></div>
+            <div class="repo-foot"><span>★ 5 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/awesome-opensource-events" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 3 -->
+          <article class="repo-card reveal" data-category="community" data-search="hacktoberfest2023 大湾区 十月黑客节 牵手 活动 开源项目 shenzhen">
+            <div class="repo-top"><span class="chip">活动与社区</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/Hacktoberfest2023" target="_blank" rel="noopener noreferrer">Hacktoberfest2023 <span aria-hidden="true">↗</span></a></h3>
+            <p>大湾区十月黑客节 2023：开源项目牵手活动，庆祝 Hacktoberfest 10 周年。</p>
+            <div class="repo-meta"><span>品牌活动</span><span>更新 2023-10-30</span></div>
+            <div class="repo-foot"><span>★ 3 &nbsp; ⑂ 2</span><a href="https://github.com/bayoss/Hacktoberfest2023" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 4 -->
+          <article class="repo-card reveal" data-category="governance" data-search="ggi-handbook-mindmap 开源治理 良策 脑图 ospo alliance cc-by mindmap">
+            <div class="repo-top"><span class="chip">治理与 OSPO</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/GGI-handbook-mindmap" target="_blank" rel="noopener noreferrer">GGI-handbook-mindmap <span aria-hidden="true">↗</span></a></h3>
+            <p>A mindmap for GGI Handbook ——《开源治理良策》中英文对照脑图。</p>
+            <div class="repo-meta"><span>CC-BY-4.0</span><a href="https://ggi-handbook.netlify.app" target="_blank" rel="noopener noreferrer">在线浏览 ↗</a></div>
+            <div class="repo-foot"><span>★ 4 &nbsp; ⑂ 2</span><a href="https://github.com/bayoss/GGI-handbook-mindmap" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 5 -->
+          <article class="repo-card reveal" data-category="governance" data-search="ospov0 ospo website template next.js typescript mit vercel 官网 模板">
+            <div class="repo-top"><span class="chip">治理与 OSPO</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/ospov0" target="_blank" rel="noopener noreferrer">ospov0 <span aria-hidden="true">↗</span></a></h3>
+            <p>An OSPO website template —— 面向开源办公室的官网模板，支持中英双语。</p>
+            <div class="repo-meta"><span>TypeScript · MIT</span><a href="https://ospov1.vercel.app" target="_blank" rel="noopener noreferrer">在线预览 ↗</a></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/ospov0" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 6 -->
+          <article class="repo-card reveal" data-category="governance" data-search="ospology ospo study todogroup lfapac 研究 fork html">
+            <div class="repo-top"><span class="chip">治理与 OSPO</span><span class="tag tag-fork">Fork</span></div>
+            <h3><a href="https://github.com/bayoss/ospology" target="_blank" rel="noopener noreferrer">ospology <span aria-hidden="true">↗</span></a></h3>
+            <p>📖 OSPOlogy - The Study of OSPOs，关于开源办公室的系统性研究资料。</p>
+            <div class="repo-meta"><span>HTML · CC-BY-4.0</span><a href="https://todogroup.org" target="_blank" rel="noopener noreferrer">上游站点 ↗</a></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/ospology" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 7 -->
+          <article class="repo-card reveal" data-category="governance" data-search="mvg minimum viable governance 最小可行治理 github fork">
+            <div class="repo-top"><span class="chip">治理与 OSPO</span><span class="tag tag-fork">Fork</span></div>
+            <h3><a href="https://github.com/bayoss/MVG" target="_blank" rel="noopener noreferrer">MVG <span aria-hidden="true">↗</span></a></h3>
+            <p>MVG = Minimum Viable Governance 最小可行治理，轻量化开源项目治理框架。</p>
+            <div class="repo-meta"><span>CC-BY-4.0</span><span>源自 github/MVG</span></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/MVG" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 8 -->
+          <article class="repo-card reveal" data-category="governance" data-search="opengovernance.dev 开放治理 资源 站点 fork apache">
+            <div class="repo-top"><span class="chip">治理与 OSPO</span><span class="tag tag-fork">Fork</span></div>
+            <h3><a href="https://github.com/bayoss/opengovernance.dev" target="_blank" rel="noopener noreferrer">opengovernance.dev <span aria-hidden="true">↗</span></a></h3>
+            <p>开放治理主题资源站 opengovernance.dev 的源码镜像与协作入口。</p>
+            <div class="repo-meta"><span>Apache-2.0</span><a href="https://opengovernance.dev" target="_blank" rel="noopener noreferrer">访问站点 ↗</a></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/opengovernance.dev" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 9 -->
+          <article class="repo-card reveal" data-category="governance" data-search="landscape2 cncf landscape interactive websites typescript apache 全景图 fork">
+            <div class="repo-top"><span class="chip">治理与 OSPO</span><span class="tag tag-fork">Fork</span></div>
+            <h3><a href="https://github.com/bayoss/landscape2" target="_blank" rel="noopener noreferrer">landscape2 <span aria-hidden="true">↗</span></a></h3>
+            <p>Landscape2 is a tool that generates interactive landscapes websites，生态全景图生成工具。</p>
+            <div class="repo-meta"><span>TypeScript · Apache-2.0</span><a href="https://landscape.cncf.io" target="_blank" rel="noopener noreferrer">示例站点 ↗</a></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/landscape2" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 10 -->
+          <article class="repo-card reveal" data-category="knowledge" data-search="xip x in public work in public read in public write 公开协作 开放">
+            <div class="repo-top"><span class="chip">开放知识</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/XiP" target="_blank" rel="noopener noreferrer">XiP <span aria-hidden="true">↗</span></a></h3>
+            <p>X in Public：Work in public, Read in public, Write in public —— 公开工作的实践倡议。</p>
+            <div class="repo-meta"><span>公开协作</span><span>更新 2025-09-01</span></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/XiP" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 11 -->
+          <article class="repo-card reveal" data-category="knowledge" data-search="pdd principles for digital development 数字发展原则 中文 翻译 cc-by">
+            <div class="repo-top"><span class="chip">开放知识</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/PDD" target="_blank" rel="noopener noreferrer">PDD <span aria-hidden="true">↗</span></a></h3>
+            <p>Principles for Digital Development 数字发展原则九条原则的中文翻译与背景资料。</p>
+            <div class="repo-meta"><span>CC-BY-4.0</span><span>更新 2025-06-20</span></div>
+            <div class="repo-foot"><span>★ 1 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/PDD" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 12 -->
+          <article class="repo-card reveal" data-category="infra" data-search="bayoss-website community website next.js vercel v0 官网 原型">
+            <div class="repo-top"><span class="chip">站点与档案</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/bayoss-website" target="_blank" rel="noopener noreferrer">bayoss-website <span aria-hidden="true">↗</span></a></h3>
+            <p>BayOSS Community Website，社区站点的 Next.js 双语原型与历史版本。</p>
+            <div class="repo-meta"><span>Next.js</span><a href="https://bayoss.vercel.app/" target="_blank" rel="noopener noreferrer">预览 ↗</a></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/bayoss-website" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 13 -->
+          <article class="repo-card reveal" data-category="infra" data-search="bayoss.github.io 官方 社区 网站 github pages static html">
+            <div class="repo-top"><span class="chip">站点与档案</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/bayoss.github.io" target="_blank" rel="noopener noreferrer">bayoss.github.io <span aria-hidden="true">↗</span></a></h3>
+            <p>BayOSS 官方社区网站，由 GitHub Pages 托管，向所有贡献者开放。</p>
+            <div class="repo-meta"><span>GitHub Pages</span><a href="https://bayoss.github.io/" target="_blank" rel="noopener noreferrer">当前站点 ↗</a></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/bayoss.github.io" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+          <!-- 14 -->
+          <article class="repo-card reveal" data-category="infra" data-search=".github profile readme 组织 档案 欢迎 介绍">
+            <div class="repo-top"><span class="chip">站点与档案</span><span class="tag tag-origin">原创</span></div>
+            <h3><a href="https://github.com/bayoss/.github" target="_blank" rel="noopener noreferrer">.github <span aria-hidden="true">↗</span></a></h3>
+            <p>BayOSS 组织档案页：欢迎每一位开源侠客，以及社区默认配置。</p>
+            <div class="repo-meta"><span>组织档案</span><span>更新 2023-08-23</span></div>
+            <div class="repo-foot"><span>★ 0 &nbsp; ⑂ 0</span><a href="https://github.com/bayoss/.github" target="_blank" rel="noopener noreferrer">查看仓库 →</a></div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>没有找到匹配的仓库，换个关键词试试。</p>
+        <p class="data-note mono">数据快照：2026-12-30 · 实时数据请访问 <a href="https://github.com/orgs/bayoss/repositories" target="_blank" rel="noopener noreferrer">github.com/bayoss ↗</a></p>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">03 / WAYSTATION LOG</p>
+          <h2 id="events-title">我们聚在一起的时候</h2>
+          <p class="section-sub">一次读书沙龙、一场十月黑客节、一份持续更新的会议日历，都是驿站留下来的路标。</p>
+        </div>
+
+        <div class="events-layout">
+          <article class="event-feature reveal">
+            <div class="event-date">
+              <span class="event-day">27</span>
+              <span class="event-month">JUN 2026</span>
+            </div>
+            <div class="event-body">
+              <span class="event-badge">最近一期 · 活动回顾</span>
+              <h3>开源读书 mini 沙龙：漫谈 Agentic AI 时代的开源</h3>
+              <p class="event-loc">2026.6.27 14:00–17:00 &nbsp;·&nbsp; 中国 · 深圳 · 福田 上梅林</p>
+              <ul class="agenda">
+                <li><span>演讲</span> 开源的制度化以及再制度化的可能 <em>适兕 @开源之道</em></li>
+                <li><span>演讲</span> Agentic AI 时代的开源：代码、模型与开放数据的交织演进 <em>Chris YANG @BayOSS 湾区开源驿站</em></li>
+                <li><span>演讲</span> 开源硬件当做一本书来读丨从立创开源看「知识共享 × 动手造物」的新范式 <em>陈贵彬 @立创开源</em></li>
+                <li><span>交流</span> 快闪分享 &amp; 深入探讨交流</li>
+              </ul>
+              <div class="event-credits">
+                <p><strong>联合主办</strong> BayOSS 湾区开源驿站 · 开源之书共读 · 开源之法与经济</p>
+                <p><strong>场地支持</strong> vivo 开源 &nbsp;·&nbsp; <strong>赞助</strong> 王厚、振华·开源之道</p>
+              </div>
+              <a class="text-link" href="https://github.com/bayoss/community/blob/main/events/2026-6-27.md" target="_blank" rel="noopener noreferrer">查看活动详情与回顾 →</a>
+            </div>
+          </article>
+
+          <aside class="event-side reveal">
+            <div class="side-card">
+              <p class="kicker">OPEN CALENDAR</p>
+              <h3>开源活动日历</h3>
+              <p>社区开放收集国内外开源主题的会议与活动，持续公开分享。</p>
+              <ul class="mini-timeline">
+                <li><span>2025</span> KubeCon &amp; CloudNativeCon China · 中国香港</li>
+                <li><span>2025</span> 第三届 OSPO Summit · 北京</li>
+                <li><span>2025</span> 第 20 届开源中国开源世界 · 北京</li>
+                <li><span>2025</span> CCF 中国开源大会 · 上海</li>
+                <li><span>2024</span> COSCON'24 中国开源年会 · 北京</li>
+                <li><span>2024</span> FOSSASIA Summit · 河内</li>
+              </ul>
+              <a class="btn btn-outline btn-block" href="https://github.com/bayoss/awesome-opensource-events/issues/1" target="_blank" rel="noopener noreferrer">分享一场活动 →</a>
+            </div>
+            <div class="stamp-card">
+              <span class="stamp-big">2023</span>
+              <p><strong>Hacktoberfest 2023 in the Greater Bay Area</strong><br />大湾区十月黑客节 · 官方注册活动，牵手 9 个开源项目共庆 Hacktoberfest 十周年。</p>
+              <a href="https://github.com/bayoss/Hacktoberfest2023" target="_blank" rel="noopener noreferrer">回顾活动 ↗</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section class="section section-alt" id="join" aria-labelledby="join-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 / JOIN THE STATION</p>
+          <h2 id="join-title">把你的下一站，写成开源</h2>
+          <p class="section-sub">不需要门槛，也不需要自我介绍得完美。挑一条顺手的路，先参与进来。</p>
+        </div>
+
+        <div class="join-grid">
+          <article class="join-card reveal">
+            <span class="join-no">01</span>
+            <h3>打个招呼</h3>
+            <p>添加微信 <code id="wechat-id">nodexy</code>，备注所在组织 / 项目 / 社区，受邀加入 BayOSS 交流群。</p>
+            <button class="btn btn-sm btn-outline" type="button" id="copy-wechat">复制微信号</button>
+          </article>
+          <article class="join-card reveal">
+            <span class="join-no">02</span>
+            <h3>参与共建</h3>
+            <p>文章、翻译、活动分享、加入已有项目，或发起新的共创项目并作为 Owner 推动它。</p>
+            <a class="text-link" href="https://github.com/bayoss/community/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">阅读贡献指南 →</a>
+          </article>
+          <article class="join-card reveal">
+            <span class="join-no">03</span>
+            <h3>分享活动</h3>
+            <p>把你知道的开源会议、沙龙、工作坊提交到活动清单，让更多人看见并参与。</p>
+            <a class="text-link" href="https://github.com/bayoss/awesome-opensource-events/issues/new" target="_blank" rel="noopener noreferrer">提交活动 Issue →</a>
+          </article>
+          <article class="join-card reveal">
+            <span class="join-no">04</span>
+            <h3>发起提案</h3>
+            <p>在社区仓库提出新的想法，借助开放式协作的力量，一起推进开源事业可持续发展。</p>
+            <a class="text-link" href="https://github.com/bayoss/community" target="_blank" rel="noopener noreferrer">前往 community →</a>
+          </article>
+        </div>
+
+        <div class="conduct reveal">
+          <div>
+            <p class="kicker">OUR CONVENTIONS</p>
+            <h3>我们的约定</h3>
+          </div>
+          <ul>
+            <li>友好，包容</li>
+            <li>昵称备注自己所在组织 / 项目 / 社区</li>
+            <li>勿发广告，真诚交流互惠合作</li>
+          </ul>
+          <a class="text-link" href="https://github.com/bayoss/community/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer">行为准则 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section class="section" id="resources" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">05 / OPEN RESOURCES</p>
+          <h2 id="resources-title">沿途的开放书页</h2>
+          <p class="section-sub">驿站内外，这些开放资源值得常备书签。</p>
+        </div>
+
+        <div class="resource-grid">
+          <a class="resource" href="https://github.com/OpenSourceKM/oskm" target="_blank" rel="noopener noreferrer">
+            <span class="resource-kind">知识地图</span>
+            <strong>OSKM 开源知识地图</strong>
+            <p>通过开放协作维护的开源公共知识地图，学习、研究、参与与创建开源项目。</p>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource" href="https://ospo-alliance.org/ggi/" target="_blank" rel="noopener noreferrer">
+            <span class="resource-kind">治理手册</span>
+            <strong>GGI Handbook</strong>
+            <p>开源治理良策：面向组织的开源治理框架，社区维护了中英文对照脑图。</p>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource" href="https://todogroup.org/" target="_blank" rel="noopener noreferrer">
+            <span class="resource-kind">研究</span>
+            <strong>OSPOlogy</strong>
+            <p>The Study of OSPOs，关于开源办公室实践、角色与演进的研究合集。</p>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource" href="https://digitalprinciples.org/" target="_blank" rel="noopener noreferrer">
+            <span class="resource-kind">翻译</span>
+            <strong>Principles for Digital Development</strong>
+            <p>数字发展原则，BayOSS 维护了完整的九条原则中文译本。</p>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource" href="https://ospov1.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <span class="resource-kind">模板</span>
+            <strong>ospov0 · OSPO 网站模板</strong>
+            <p>一套中英双语的开源办公室官网模板，MIT 许可，可直接复用。</p>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource" href="https://github.com/bayoss/awesome-opensource-events" target="_blank" rel="noopener noreferrer">
+            <span class="resource-kind">日历</span>
+            <strong>开源活动与会议清单</strong>
+            <p>2021 年至今的国内外开源活动归档，持续开放征集新条目。</p>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 2.8 34.9 11.4v17.2L20 37.2 5.1 28.6V11.4L20 2.8Z" stroke="currentColor" stroke-width="1.6"/><circle cx="20" cy="20" r="4.2" fill="var(--accent)"/></svg>
+        </span>
+        <div>
+          <strong>BayOSS 湾区开源驿站</strong>
+          <p>在开源世界为来来往往的开源人提供一个小小驿站！</p>
+          <p class="footer-en">Provide a mini platform for open source people to come and go in the open source world.</p>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>站内导航</h4>
+          <a href="#about">关于驿站</a>
+          <a href="#projects">项目地图</a>
+          <a href="#events">活动足迹</a>
+          <a href="#join">加入我们</a>
+        </div>
+        <div>
+          <h4>社区入口</h4>
+          <a href="https://github.com/bayoss" target="_blank" rel="noopener noreferrer">GitHub 组织 ↗</a>
+          <a href="https://github.com/bayoss/community" target="_blank" rel="noopener noreferrer">community ↗</a>
+          <a href="https://github.com/bayoss/community/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">贡献指南 ↗</a>
+          <a href="https://github.com/bayoss/community/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer">行为准则 ↗</a>
+        </div>
+        <div>
+          <h4>找到我们</h4>
+          <span>微信：nodexy</span>
+          <span>地点：粤港澳大湾区 · 深圳</span>
+          <a href="https://github.com/bayoss/bayoss.github.io" target="_blank" rel="noopener noreferrer">本站源码 ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="mono">© 2023–2026 BAYOSS · 社区文档 CC0-1.0 · BUILT IN THE OPEN</span>
+      <a href="#top" class="back-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
